@@ -9,30 +9,30 @@ export interface NewRoundEvent {
 interface MatchExecutorInitializer {
   initialize: <
     MatchType,
-    UserStateType, // more like RoundState, come back to this
+    RoundState,
     MoveType extends RoundNumbered,
     TickEvent
   >(
     matchEnvironment: MatchType,
     maxRound: number,
-    roundState: UserStateType,
+    roundState: RoundState,
     seeds: Seed[],
     userInputs: MoveType[],
     processTick: (
-      mt: MatchType,
-      s: UserStateType,
-      m: MoveType[],
+      matchEnvironment: MatchType,
+      roundState: RoundState,
+      moves: MoveType[],
       c: number,
       randomnessGenerator: Prando
     ) => TickEvent
   ) => {
     currentRound: number;
-    currentState: UserStateType;
+    currentState: RoundState;
     roundExecutor: null | {
       currentTick: number;
-      currentState: UserStateType;
+      currentState: RoundState;
       tick: () => TickEvent;
-      endState: () => UserStateType;
+      endState: () => RoundState;
     };
     __nextRound: () => void;
     tick: () => TickEvent | NewRoundEvent | null;
