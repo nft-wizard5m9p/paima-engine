@@ -15,7 +15,6 @@
   ],
   "scripts": {
     "prebuild": "npm run generate-types",
-    "compile": "npx pgtyped -w -c pgtypedconfig.json",
     "build": "tsc",
     "generate-types": "npx typechain --target=web3-v1 'src/artifacts/*.json' --out-dir src/contract-types",
     "test": "echo \"Error: no test specified\" && exit 1",
@@ -26,8 +25,5 @@
     "@types/express": "^4.17.13",
     "@types/node": "^17.0.25",
     "typechain": "^8.1.1"
-  },
-  "dependencies": {
-    "@pgtyped/query": "1.0.1"
   }
 }
