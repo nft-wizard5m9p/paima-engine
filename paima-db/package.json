@@ -1,0 +1,28 @@
+{
+  "name": "@paima/db",
+  "version": "1.0.0",
+  "description": "Library for Paima database interaction",
+  "main": "build/index.js",
+  "type": "module",
+  "types": "build/index.d.ts",
+  "export": {
+    ".": {
+      "types": "./build/index.d.ts"
+    }
+  },
+  "files": [
+    "/build"
+  ],
+  "scripts": {
+    "compile": "npx pgtyped -w -c pgtypedconfig.json",
+    "build": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "prettier --write '**/*.ts'"
+  },
+  "devDependencies": {
+    "@types/node": "^17.0.25"
+  },
+  "dependencies": {
+    "@pgtyped/query": "1.0.1"
+  }
+}
