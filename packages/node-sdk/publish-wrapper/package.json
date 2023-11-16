@@ -1,0 +1,32 @@
+{
+  "name": "@paima/node-sdk",
+  "version": "2.0.1",
+  "publishConfig": {
+    "access": "public"
+  },
+  "description": "Node SDK for Paima Engine",
+  "type": "module",
+  "author": "Paima Studios",
+  "license": "See license file",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PaimaStudios/paima-engine.git"
+  },
+  "homepage": "https://docs.paimastudios.com",
+  "keywords": [
+    "autonomous worlds",
+    "focg",
+    "onchain game",
+    "paima"
+  ],
+  "scripts": {
+    "lint:eslint": "eslint .",
+    "build:copy": "cp package.json ./build/ && cp README.md ./build/",
+    "build": "npx tsc --build tsconfig.json && npm run build:copy"
+  },
+  "devDependencies": {},
+  "dependencies": {
+    "@paima/db": "2.0.1",
+    "@paima/utils-backend": "2.0.1"
+  }
+}

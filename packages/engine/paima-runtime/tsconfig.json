@@ -7,6 +7,6 @@
   "include": ["src/**/*", "test/**/*"],
   "references": [
     { "path": "../../paima-sdk/paima-utils/tsconfig.build.json" },
-    { "path": "../../paima-sdk/paima-db" },
+    { "path": "../../node-sdk/paima-db" },
   ]
 }

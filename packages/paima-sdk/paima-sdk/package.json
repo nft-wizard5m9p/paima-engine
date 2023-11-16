@@ -28,12 +28,10 @@
   "dependencies": {
     "@paima/concise": "2.0.1",
     "@paima/crypto": "2.0.1",
-    "@paima/db": "2.0.1",
     "@paima/executors": "2.0.1",
     "@paima/mw-core": "2.0.1",
     "@paima/prando": "2.0.1",
     "@paima/providers": "2.0.1",
-    "@paima/utils-backend": "2.0.1",
     "@paima/utils": "2.0.1"
   }
 }
