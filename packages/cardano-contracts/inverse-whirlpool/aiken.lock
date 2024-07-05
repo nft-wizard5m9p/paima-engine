@@ -3,7 +3,7 @@
 
 [[requirements]]
 name = "aiken-lang/stdlib"
-version = "1.8.0"
+version = "1.9.0"
 source = "github"
 
 [[requirements]]
@@ -18,7 +18,7 @@ source = "github"
 
 [[packages]]
 name = "aiken-lang/stdlib"
-version = "1.8.0"
+version = "1.9.0"
 requirements = []
 source = "github"
 
@@ -35,5 +35,5 @@ requirements = []
 source = "github"
 
 [etags]
-"aiken-lang/fuzz@main" = [{ secs_since_epoch = 1720150725, nanos_since_epoch = 992213907 }, "a8294651f1577c671d580c99c9bc5445ef1fd44e4aa3dde550434a4cbc8d50b6"]
-"aiken-lang/sparse-merkle-tree@main" = [{ secs_since_epoch = 1720150726, nanos_since_epoch = 612401934 }, "076db86c829f1bf2be5e996c9c1a714efcb761452d8abb8ae2b311e95c4aa6ed"]
+"aiken-lang/fuzz@main" = [{ secs_since_epoch = 1719706506, nanos_since_epoch = 372363000 }, "a8294651f1577c671d580c99c9bc5445ef1fd44e4aa3dde550434a4cbc8d50b6"]
+"aiken-lang/sparse-merkle-tree@main" = [{ secs_since_epoch = 1719706506, nanos_since_epoch = 549403000 }, "076db86c829f1bf2be5e996c9c1a714efcb761452d8abb8ae2b311e95c4aa6ed"]
